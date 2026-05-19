@@ -1,0 +1,26 @@
+# 路径
+DATA_PATH = "data/Brandimarte/Mk05.fjs"
+RESULT_PATH = "results/"
+
+# 束搜索宽度
+BEAM_WIDTH = 1
+
+# 遗传算法参数
+POP_SIZE = 150
+GENERATIONS = 1000
+CROSSOVER_RATE = 0.9
+MUTATION_RATE = 0.2
+TOURNAMENT_SIZE = 4
+ELITE_SIZE = 5
+
+# 惩罚值
+PENALTY_FITNESS = 1e9
+
+# 随机种子
+RANDOM_SEED = 42
+
+MAX_EVALUATIONS = 10000       # 固定评估次数上限
+# 束宽上限设为种群个体数
+MAX_BEAM_WIDTH = 3
+# 停滞代数阈值现在等于 MAX_BEAM_WIDTH，用于触发重启
+STUCK_GENERATIONS = min(POP_SIZE, 20)
